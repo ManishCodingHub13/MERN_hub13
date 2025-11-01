@@ -1,0 +1,201 @@
+/* --- Home Page Container --- */
+.home {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     height: 100vh;
+     background-color: #f0f0f0;
+}
+
+/* --- Title --- */
+.home h1 {
+     margin: 20px 0;
+     color: #333;
+     font-size: 3rem;
+     font-weight: 700;
+     text-align: center;
+     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Subheadings --- */
+.home h2 {
+     margin: 0 10px 0 10px;
+     color: #666;
+     font-size: 1.5rem;
+     font-weight: 550;
+     text-align: center;
+     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Create Form (input + button side-by-side) --- */
+.create_form {
+     display: flex;
+     flex-direction: row;
+     align-items: center;
+     justify-content: center;
+     gap: 10px;
+     margin-top: 20px;
+}
+
+.create_form input {
+     padding: 10px;
+     width: 250px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     font-size: 1rem;
+     outline: none;
+     transition: border-color 0.3s ease;
+}
+
+.create_form input:focus {
+     border-color: #28a745;
+}
+
+.create_form button {
+     padding: 10px 20px;
+     background-color: #28a745;
+     color: white;
+     border: none;
+     border-radius: 4px;
+     cursor: pointer;
+     font-size: 1rem;
+     transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.create_form button:hover {
+     background-color: #218838;
+     transform: translateY(-1px);
+}
+
+
+/* --- Todo List Container --- */
+.todo-list {
+     display: flex;
+     flex-direction: column;
+     gap: 10px;
+     width: 380px;
+     margin-top: 20px;
+}
+
+/* --- Todo Item Layout --- */
+.todo-item {
+     display: flex;
+     align-items: center;
+     background-color: #fff;
+     border: 1px solid #ddd;
+     border-radius: 10px;
+     padding: 12px 16px;
+     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+     transition: all 0.3s ease;
+}
+
+.todo-item:hover {
+     transform: translateY(-2px);
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+     .todo-list {
+          width: 100%;
+          max-width: 640px;
+          margin-top: 20px;
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+     }
+
+     .todo-item {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          background: #fff;
+          padding: 12px 16px;
+          border-radius: 8px;
+          box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+     }
+
+     .checkbox {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+     }
+
+     .icon {
+          color: #888;
+          font-size: 1.1rem;
+     }
+
+     .delete-icon {
+          color: #e55353;
+          cursor: pointer;
+          transition: transform .12s ease, opacity .12s ease;
+     }
+     .delete-icon:hover { transform: scale(1.08); opacity: 0.9 }
+
+     .todo-task { color: #222; font-size: 1rem }
+     .todo-task.completed { text-decoration: line-through; color: #999 }
+
+     .no-record { margin-top: 40px; color: #777 }
+
+     /* Create form tweaks */
+     .create_form { display:flex; gap:12px; align-items:center }
+     .create_form input { flex:1; max-width:520px }
+
+     @media (max-width: 600px) {
+          .home h1 { font-size: 2rem }
+          .todo-list { max-width: 92% }
+     }
+
+/* --- Left side: checkbox + task --- */
+.checkbox {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     font-size: 1.1rem;
+     color: #333;
+     font-weight: 500;
+}
+
+/* --- Task text --- */
+.todo-task.completed {
+     margin-left: 10px;
+     text-decoration: line-through;
+     color: #999;
+     font-style: italic;
+}
+
+/* --- Icons --- */
+.icon {
+     margin-left: 10px;
+     font-size: 1.2rem;
+     cursor: pointer;
+     transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Circle icon color (left) */
+.checkbox .icon {
+     color: #28a745;
+}
+
+.checkbox .icon:hover {
+     transform: scale(1.2);
+}
+
+/* Trash icon (right side) */
+.delete-icon {
+     color: #dc3545;
+}
+
+.delete-icon:hover {
+     color: #b02a37;
+     transform: scale(1.2);
+}
+
+
+/* --- No Record Box --- */
+.no-record {
+     background-color: #fff;
+     padding: 15px 25px;
+     border-radius: 8px;
+     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+     margin-top: 30px;
+     text-align: center;
+}
